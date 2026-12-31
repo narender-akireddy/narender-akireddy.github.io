@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Narender — backend Java engineer building AI infrastructure in public. Five tested services, one build a day, CI green on every push.">
+  <title>Narender — Backend &amp; AI Infrastructure Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top">narender<span class="logo-dot">.</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#aws">AWS roadmap</a>
+        <a href="#how">How I work</a>
+        <a class="nav-cta" href="https://github.com/narender-akireddy">GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Backend Java engineer → AI infrastructure</p>
+      <h1>Hi, I'm Narender.<br>I build AI infrastructure <em>in public.</em></h1>
+      <p class="hero-text">
+        I learn by building small, tested things and pushing them where anyone can
+        check the work — one build a day, every repo CI-green. Five services that
+        together look like a small AI platform, plus an AWS roadmap going service
+        by service from foundations to production.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See the projects</a>
+        <a class="btn btn-ghost" href="https://github.com/narender-akireddy">github.com/narender-akireddy</a>
+      </div>
+      <dl class="stats">
+        <div><dt>313</dt><dd>tests across the five repos</dd></div>
+        <div><dt>Daily</dt><dd>improvement commits, real fixes</dd></div>
+        <div><dt>CI green</dt><dd>GitHub Actions on every push</dd></div>
+      </dl>
+    </section>
+
+    <section class="section container" id="projects">
+      <h2>AI infrastructure portfolio</h2>
+      <p class="section-lede">
+        Five services, each one a piece of running models in production:
+        serving, infrastructure, GPU inference, monitoring, and the platform
+        layer in front of all of it.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <p class="card-kicker">01 · Serving</p>
+          <h3><a href="https://github.com/narender-akireddy/ai-fastapi-docker-k8s">ai-fastapi-docker-k8s</a></h3>
+          <p>Containerized inference API with health probes, Prometheus metrics,
+             and explain/batch endpoints. Batch scoring runs as one vectorized
+             model call, not one call per text.</p>
+          <p class="card-meta">FastAPI · Docker · Kubernetes · 53 tests</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">02 · Infrastructure</p>
+          <h3><a href="https://github.com/narender-akireddy/aws-ai-infrastructure-terraform">aws-ai-infrastructure-terraform</a></h3>
+          <p>VPC, EKS with a GPU node group, IRSA roles, ECR, and an S3 model
+             bucket in Terraform. Bad inputs fail at plan time, not after the
+             cluster exists.</p>
+          <p class="card-meta">Terraform · AWS · EKS · 45 tests</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">03 · GPU inference</p>
+          <h3><a href="https://github.com/narender-akireddy/gpu-llm-inference-vllm">gpu-llm-inference-vllm</a></h3>
+          <p>OpenAI-compatible gateway over vLLM with streaming responses and
+             time-to-first-token, latency, and token metrics. Engine failures
+             surface as counted 502s, never silent hangs.</p>
+          <p class="card-meta">vLLM · FastAPI · SSE · 60 tests</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">04 · Monitoring</p>
+          <h3><a href="https://github.com/narender-akireddy/ai-infrastructure-monitoring">ai-infrastructure-monitoring</a></h3>
+          <p>Prometheus scraping, alert rules, and a Grafana dashboard for
+             inference services — latency, error rate, and GPU temperature,
+             with impossible readings rejected before they can mask an alert.</p>
+          <p class="card-meta">Prometheus · Grafana · 101 tests</p>
+        </article>
+
+        <article class="card">
+          <p class="card-kicker">05 · Platform</p>
+          <h3><a href="https://github.com/narender-akireddy/production-ai-platform">production-ai-platform</a></h3>
+          <p>The layer in front of model backends: API-key auth, rate limiting,
+             canary routing, and circuit breakers that admit exactly one trial
+             call when half-open.</p>
+          <p class="card-meta">FastAPI · CI/CD · autoscaling · 54 tests</p>
+        </article>
+
+        <article class="card card-note">
+          <p class="card-kicker">Honest limits</p>
+          <h3>What wasn't run, said plainly</h3>
+          <p>My dev VM has no GPU and no Kubernetes cluster, so every README
+             states exactly what was verified locally or in CI — and gives the
+             commands to run the rest for real. No claim without a check
+             behind it.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="aws">
+      <div class="aws-band">
+        <div>
+          <h2><a href="https://github.com/narender-akireddy/aws-roadmap">aws-roadmap</a></h2>
+          <p>
+            AWS service by service — foundations to production, one service a
+            day. Each day is a short lesson, a small tested build, and a push:
+            IAM, VPC, EC2, S3, Route 53, Lambda, API Gateway, RDS, DynamoDB,
+            SQS, CloudWatch so far, on the way to Docker, ECS/EKS, CI/CD,
+            Terraform, and cost optimization.
+          </p>
+        </div>
+        <dl class="stats stats-inline">
+          <div><dt>11 / 16</dt><dd>services done</dd></div>
+          <div><dt>137</dt><dd>tests, repo-wide</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section container" id="how">
+      <h2>How I work</h2>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Proof, not adjectives</h3>
+          <p>Every claim on this page points at a repo, a test count, or a CI
+             run. If I say it works, there's a check you can rerun.</p>
+        </article>
+        <article class="card">
+          <h3>Bugs found by probing</h3>
+          <p>The daily commits are real fixes — half-open breakers, blank
+             model names, junk config values — each reproduced live before
+             it was fixed. No filler commits.</p>
+        </article>
+        <article class="card">
+          <h3>Backend roots</h3>
+          <p>Java and Spring Boot services are my day job. The AI
+             infrastructure work builds on that: APIs, queues, databases,
+             and the operational layer around them.</p>
+        </article>
+      </div>
+      <p class="stack">
+        Java / Spring Boot · Python / FastAPI · Kubernetes · Terraform · AWS ·
+        Prometheus / Grafana · GitHub Actions
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Narender · United States</p>
+    <p><a href="https://github.com/narender-akireddy">github.com/narender-akireddy</a></p>
+  </footer>
+</body>
+</html>
