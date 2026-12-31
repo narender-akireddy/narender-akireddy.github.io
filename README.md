@@ -1,15 +1,31 @@
-# narender-akireddy.github.io
+# Narendar Akireddy — engineering portfolio
 
-My portfolio site, live at https://narender-akireddy.github.io/
+Public portfolio: https://narender-akireddy.github.io/
 
-Plain HTML and CSS, no build step. GitHub Pages serves it straight from
-this repo, so editing `index.html` and pushing is the whole deploy.
+A responsive, dependency-free GitHub Pages site. The experience summaries describe client engagements at a non-confidential level, and the public learning projects are separate from professional work.
 
-The projects it links to:
+## Preview
 
-- [ai-fastapi-docker-k8s](https://github.com/narender-akireddy/ai-fastapi-docker-k8s) — containerized inference API
-- [aws-ai-infrastructure-terraform](https://github.com/narender-akireddy/aws-ai-infrastructure-terraform) — VPC, EKS, IRSA in Terraform
-- [gpu-llm-inference-vllm](https://github.com/narender-akireddy/gpu-llm-inference-vllm) — OpenAI-compatible vLLM gateway
-- [ai-infrastructure-monitoring](https://github.com/narender-akireddy/ai-infrastructure-monitoring) — Prometheus/Grafana for inference services
-- [production-ai-platform](https://github.com/narender-akireddy/production-ai-platform) — auth, rate limiting, canary, circuit breakers
-- [aws-roadmap](https://github.com/narender-akireddy/aws-roadmap) — AWS service by service, one build a day
+```sh
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000. The site needs no build step, API key, backend, external fonts, or paid hosting.
+
+## Checks
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+The checks cover unique anchor IDs, navigation targets, local files, and expected public repository links. They do not replace visual browser or deployment verification.
+
+## Content maintenance
+
+- Update experience summaries only with approved, accurate public information.
+- Add project links after reviewing the repository and its documented verification scope.
+- Keep mock tests, local experiments, and actual production deployments distinct.
+- Do not publish internal client code, screenshots, names, identifiers, personal data, or credentials.
+- Add a verified public résumé and professional contact link only after the owner supplies or approves them.
+
+The site is published through GitHub Pages when changes are merged into its configured publishing branch.

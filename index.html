@@ -1,164 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Narender — backend Java engineer building AI infrastructure in public. Five tested services, one build a day, CI green on every push.">
-  <title>Narender — Backend &amp; AI Infrastructure Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Narendar Akireddy — software engineer with enterprise application, backend and platform experience, building toward AI infrastructure engineering through public labs.">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Narendar Akireddy | Software &amp; Platform Engineering</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="logo" href="#top">narender<span class="logo-dot">.</span></a>
-      <div class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#aws">AWS roadmap</a>
-        <a href="#how">How I work</a>
-        <a class="nav-cta" href="https://github.com/narender-akireddy">GitHub</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Narendar Akireddy, home"><span class="monogram" aria-hidden="true">na</span><span>Narendar Akireddy</span></a>
+    <div class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="github-link" href="https://github.com/narender-akireddy">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> SOFTWARE ENGINEERING / PLATFORM SYSTEMS</p>
+      <h1 id="hero-title">Narendar<br>Akireddy<span class="accent">.</span></h1>
+      <p class="hero-role">Enterprise software engineer.<br>Building toward AI infrastructure.</p>
+      <p class="lede">I work across application development, backend integrations and production support. I’m extending that foundation into model serving, cloud infrastructure, and the reliability of AI platforms.</p>
+      <div class="actions">
+        <a class="button primary" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="https://github.com/narender-akireddy">View GitHub <span aria-hidden="true">↗</span></a>
       </div>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero container">
-      <p class="eyebrow">Backend Java engineer → AI infrastructure</p>
-      <h1>Hi, I'm Narender.<br>I build AI infrastructure <em>in public.</em></h1>
-      <p class="hero-text">
-        I learn by building small, tested things and pushing them where anyone can
-        check the work — one build a day, every repo CI-green. Five services that
-        together look like a small AI platform, plus an AWS roadmap going service
-        by service from foundations to production.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">See the projects</a>
-        <a class="btn btn-ghost" href="https://github.com/narender-akireddy">github.com/narender-akireddy</a>
+    </div>
+    <aside class="hero-panel" aria-labelledby="focus-heading">
+      <div class="panel-top"><span>ENGINEERING FOCUS</span><span class="panel-indicator" aria-hidden="true"></span></div>
+      <h2 id="focus-heading">From application to infrastructure.</h2>
+      <div class="path">
+        <div class="path-node"><span class="path-icon" aria-hidden="true">01</span><div><strong>Enterprise applications</strong><small>Java · React · APIs · SQL</small></div></div>
+        <div class="path-node"><span class="path-icon" aria-hidden="true">02</span><div><strong>Platform &amp; reliability</strong><small>Containers · CI/CD · troubleshooting</small></div></div>
+        <div class="path-node active"><span class="path-icon" aria-hidden="true">03</span><div><strong>AI infrastructure labs</strong><small>Kubernetes · inference · observability</small></div></div>
       </div>
-      <dl class="stats">
-        <div><dt>313</dt><dd>tests across the five repos</dd></div>
-        <div><dt>Daily</dt><dd>improvement commits, real fixes</dd></div>
-        <div><dt>CI green</dt><dd>GitHub Actions on every push</dd></div>
-      </dl>
-    </section>
+      <p class="panel-note">Professional experience and independent, AI-assisted learning projects are presented separately.</p>
+    </aside>
+  </section>
 
-    <section class="section container" id="projects">
-      <h2>AI infrastructure portfolio</h2>
-      <p class="section-lede">
-        Five services, each one a piece of running models in production:
-        serving, infrastructure, GPU inference, monitoring, and the platform
-        layer in front of all of it.
-      </p>
-
-      <div class="grid">
-        <article class="card">
-          <p class="card-kicker">01 · Serving</p>
-          <h3><a href="https://github.com/narender-akireddy/ai-fastapi-docker-k8s">ai-fastapi-docker-k8s</a></h3>
-          <p>Containerized inference API with health probes, Prometheus metrics,
-             and explain/batch endpoints. Batch scoring runs as one vectorized
-             model call, not one call per text.</p>
-          <p class="card-meta">FastAPI · Docker · Kubernetes · 53 tests</p>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">02 · Infrastructure</p>
-          <h3><a href="https://github.com/narender-akireddy/aws-ai-infrastructure-terraform">aws-ai-infrastructure-terraform</a></h3>
-          <p>VPC, EKS with a GPU node group, IRSA roles, ECR, and an S3 model
-             bucket in Terraform. Bad inputs fail at plan time, not after the
-             cluster exists.</p>
-          <p class="card-meta">Terraform · AWS · EKS · 45 tests</p>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">03 · GPU inference</p>
-          <h3><a href="https://github.com/narender-akireddy/gpu-llm-inference-vllm">gpu-llm-inference-vllm</a></h3>
-          <p>OpenAI-compatible gateway over vLLM with streaming responses and
-             time-to-first-token, latency, and token metrics. Engine failures
-             surface as counted 502s, never silent hangs.</p>
-          <p class="card-meta">vLLM · FastAPI · SSE · 60 tests</p>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">04 · Monitoring</p>
-          <h3><a href="https://github.com/narender-akireddy/ai-infrastructure-monitoring">ai-infrastructure-monitoring</a></h3>
-          <p>Prometheus scraping, alert rules, and a Grafana dashboard for
-             inference services — latency, error rate, and GPU temperature,
-             with impossible readings rejected before they can mask an alert.</p>
-          <p class="card-meta">Prometheus · Grafana · 101 tests</p>
-        </article>
-
-        <article class="card">
-          <p class="card-kicker">05 · Platform</p>
-          <h3><a href="https://github.com/narender-akireddy/production-ai-platform">production-ai-platform</a></h3>
-          <p>The layer in front of model backends: API-key auth, rate limiting,
-             canary routing, and circuit breakers that admit exactly one trial
-             call when half-open.</p>
-          <p class="card-meta">FastAPI · CI/CD · autoscaling · 54 tests</p>
-        </article>
-
-        <article class="card card-note">
-          <p class="card-kicker">Honest limits</p>
-          <h3>What wasn't run, said plainly</h3>
-          <p>My dev VM has no GPU and no Kubernetes cluster, so every README
-             states exactly what was verified locally or in CI — and gives the
-             commands to run the rest for real. No claim without a check
-             behind it.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section container" id="aws">
-      <div class="aws-band">
-        <div>
-          <h2><a href="https://github.com/narender-akireddy/aws-roadmap">aws-roadmap</a></h2>
-          <p>
-            AWS service by service — foundations to production, one service a
-            day. Each day is a short lesson, a small tested build, and a push:
-            IAM, VPC, EC2, S3, Route 53, Lambda, API Gateway, RDS, DynamoDB,
-            SQS, CloudWatch so far, on the way to Docker, ECS/EKS, CI/CD,
-            Terraform, and cost optimization.
-          </p>
+  <section class="experience section wrap" id="experience" aria-labelledby="experience-title">
+    <div class="section-head">
+      <div><p class="eyebrow">PROFESSIONAL EXPERIENCE</p><h2 id="experience-title">Enterprise engineering</h2></div>
+      <p>Selected client engagements, described at a non-confidential level.</p>
+    </div>
+    <div class="experience-grid">
+      <article class="experience-card">
+        <div class="experience-top">
+          <div class="company-mark" aria-hidden="true">D<span>.</span></div>
+          <div><p class="context">Recent client engagement · Public sector</p><h3>Deloitte</h3><p class="role">Java application development &amp; modernization</p></div>
         </div>
-        <dl class="stats stats-inline">
-          <div><dt>11 / 16</dt><dd>services done</dd></div>
-          <div><dt>137</dt><dd>tests, repo-wide</dd></div>
-        </dl>
-      </div>
-    </section>
+        <p>Contributed to the enhancement and maintenance of enterprise benefits applications, where correct business rules and dependable integrated workflows are critical.</p>
+        <h4>Representative contributions</h4>
+        <ul>
+          <li>Worked on account-management workflows and backend validations across Java web and enterprise service layers.</li>
+          <li>Investigated application and data issues with SQL, logs, and end-to-end functional testing.</li>
+          <li>Supported release readiness through impact analysis, developer checklists, defect verification, and cross-team coordination.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>Java</li><li>JSP / Servlets</li><li>EJB</li><li>WebSphere</li><li>DB2 / Oracle</li><li>SQL</li></ul>
+      </article>
+      <article class="experience-card">
+        <div class="experience-top">
+          <div class="company-mark gs" aria-hidden="true">GS</div>
+          <div><p class="context">Prior client engagement · Financial services</p><h3>Goldman Sachs</h3><p class="role">Software engineering &amp; production operations</p></div>
+        </div>
+        <p>Worked on engineering-adoption tooling and enterprise application operations, bringing together frontend development, service integration and production troubleshooting.</p>
+        <h4>Representative contributions</h4>
+        <ul>
+          <li>Developed dashboard views and drill-down experiences for engineering adoption and reporting.</li>
+          <li>Integrated frontend data flows with backend APIs and analytical query results.</li>
+          <li>Supported reporting operations, scheduled workloads, incident investigation and rerun validation.</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>React</li><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>BigQuery</li><li>Docker / EKS</li></ul>
+      </article>
+    </div>
 
-    <section class="section container" id="how">
-      <h2>How I work</h2>
-      <div class="grid grid-3">
-        <article class="card">
-          <h3>Proof, not adjectives</h3>
-          <p>Every claim on this page points at a repo, a test count, or a CI
-             run. If I say it works, there's a check you can rerun.</p>
-        </article>
-        <article class="card">
-          <h3>Bugs found by probing</h3>
-          <p>The daily commits are real fixes — half-open breakers, blank
-             model names, junk config values — each reproduced live before
-             it was fixed. No filler commits.</p>
-        </article>
-        <article class="card">
-          <h3>Backend roots</h3>
-          <p>Java and Spring Boot services are my day job. The AI
-             infrastructure work builds on that: APIs, queues, databases,
-             and the operational layer around them.</p>
-        </article>
-      </div>
-      <p class="stack">
-        Java / Spring Boot · Python / FastAPI · Kubernetes · Terraform · AWS ·
-        Prometheus / Grafana · GitHub Actions
-      </p>
-    </section>
-  </main>
+    <div class="case-studies">
+      <div class="case-heading"><h3>How I approach engineering problems</h3><p>Generalized examples from professional work.</p></div>
+      <article class="case">
+        <div class="case-title"><span class="case-label">APPLICATION ENGINEERING</span><h4>Complex workflows &amp; business rules</h4></div>
+        <div><span class="field-label">Challenge</span><p>Changes to account workflows must keep existing scenarios correct across multiple screens and service calls.</p></div>
+        <div><span class="field-label">Approach</span><p>Trace UI-to-service-to-data behavior, validate edge cases, and verify the resulting state with targeted queries and regression scenarios.</p></div>
+      </article>
+      <article class="case">
+        <div class="case-title"><span class="case-label">PLATFORM ENGINEERING</span><h4>Engineering adoption &amp; reporting</h4></div>
+        <div><span class="field-label">Challenge</span><p>Complex operational data needs to become understandable and actionable for engineering teams.</p></div>
+        <div><span class="field-label">Approach</span><p>Build reusable dashboard views, connect API data, and investigate inconsistencies across the presentation and data layers.</p></div>
+      </article>
+      <article class="case">
+        <div class="case-title"><span class="case-label">PRODUCTION SUPPORT</span><h4>Operational reliability</h4></div>
+        <div><span class="field-label">Challenge</span><p>Scheduled processes and application failures require diagnosis without introducing further regressions.</p></div>
+        <div><span class="field-label">Approach</span><p>Review logs and job status, isolate failure points, validate recovery, and communicate findings for follow-up.</p></div>
+      </article>
+    </div>
+  </section>
 
-  <footer class="footer container">
-    <p>Narender · United States</p>
-    <p><a href="https://github.com/narender-akireddy">github.com/narender-akireddy</a></p>
-  </footer>
+  <section class="projects-section" id="projects" aria-labelledby="projects-title">
+    <div class="wrap section">
+      <div class="section-head">
+        <div><p class="eyebrow">PUBLIC PROJECTS</p><h2 id="projects-title">Building reliable AI systems</h2></div>
+        <p>Independent learning labs with source code, runnable examples and documented verification limits.</p>
+      </div>
+      <article class="featured">
+        <div>
+          <p class="eyebrow">FEATURED PROJECT</p>
+          <h3>AI Infrastructure &amp; Operations Lab</h3>
+          <p>A central hub for AI infrastructure practice: small standalone operational exercises and a map of specialized projects.</p>
+          <ul class="tags" aria-label="Project technologies"><li>Python</li><li>GPU health</li><li>Unit tests</li><li>Incident response</li></ul>
+          <a class="feature-link" href="https://github.com/narender-akireddy/ai-infrastructure-lab">Explore lab on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="architecture" aria-label="Conceptual AI infrastructure learning architecture">
+          <p>CONCEPTUAL PLATFORM MAP</p>
+          <div class="arch-node gateway">API gateway<span>Access · routing · resilience</span></div>
+          <span class="connector" aria-hidden="true"></span>
+          <div class="arch-pair"><div class="arch-node">Model serving<span>FastAPI / vLLM</span></div><div class="arch-node">Observability<span>Metrics / alerts</span></div></div>
+          <span class="connector" aria-hidden="true"></span>
+          <div class="arch-node foundation">Cloud &amp; containers<span>Terraform / Kubernetes</span></div>
+          <small>Separate learning projects; not a deployed production system.</small>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project"><div class="project-type">MODEL SERVING</div><h3>Containerized inference API</h3><p>FastAPI model endpoints, Docker packaging, health probes, metrics and Kubernetes manifests.</p><ul class="tags"><li>FastAPI</li><li>Docker</li><li>Kubernetes</li></ul><a href="https://github.com/narender-akireddy/ai-fastapi-docker-k8s">View repository <span aria-hidden="true">↗</span></a></article>
+        <article class="project"><div class="project-type">INFRASTRUCTURE AS CODE</div><h3>AWS AI platform</h3><p>Terraform modules for VPC, EKS, IAM roles, registry and model storage; GPU resources are optional.</p><ul class="tags"><li>Terraform</li><li>AWS</li><li>EKS</li></ul><a href="https://github.com/narender-akireddy/aws-ai-infrastructure-terraform">View repository <span aria-hidden="true">↗</span></a></article>
+        <article class="project"><div class="project-type">LLM INFERENCE</div><h3>vLLM inference gateway</h3><p>OpenAI-compatible streaming gateway with bounded concurrency, metrics and a CPU mock engine.</p><ul class="tags"><li>vLLM</li><li>Python</li><li>SSE</li></ul><a href="https://github.com/narender-akireddy/gpu-llm-inference-vllm">View repository <span aria-hidden="true">↗</span></a></article>
+        <article class="project"><div class="project-type">OBSERVABILITY</div><h3>AI infrastructure monitoring</h3><p>Health checks, GPU telemetry, Prometheus alert rules and Grafana dashboard configuration.</p><ul class="tags"><li>Prometheus</li><li>Grafana</li><li>GPU metrics</li></ul><a href="https://github.com/narender-akireddy/ai-infrastructure-monitoring">View repository <span aria-hidden="true">↗</span></a></article>
+        <article class="project"><div class="project-type">PLATFORM RELIABILITY</div><h3>Integrated AI gateway</h3><p>Authentication, rate limiting, canary routing and circuit breakers with simulated backends.</p><ul class="tags"><li>FastAPI</li><li>Resilience</li><li>API security</li></ul><a href="https://github.com/narender-akireddy/production-ai-platform">View repository <span aria-hidden="true">↗</span></a></article>
+        <article class="project"><div class="project-type">BACKEND ENGINEERING</div><h3>Installment plan microservice</h3><p>Independent Java and Spring Boot REST demo with persistence, payment calculations and lifecycle events.</p><ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li></ul><a href="https://github.com/narender-akireddy/installment-service">View repository <span aria-hidden="true">↗</span></a></article>
+      </div>
+      <div class="learning-banner"><div><h3>AWS learning roadmap</h3><p>Hands-on service exercises covering cloud foundations, application services and platform operations, using local mocks where applicable.</p></div><a class="button secondary" href="https://github.com/narender-akireddy/aws-roadmap">Explore AWS roadmap <span aria-hidden="true">↗</span></a></div>
+      <p class="verification"><strong>Verification scope:</strong> The project READMEs describe their own tests and runtime limitations. Mocked services and synthetic GPU telemetry are learning exercises, not production benchmarks. Real GPU execution, cloud deployment and live cluster validation should only be claimed after separate verification. These public projects are AI-assisted educational work.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="skills" aria-labelledby="skills-title">
+    <div class="section-head"><div><p class="eyebrow">TECHNICAL PROFILE</p><h2 id="skills-title">Skills &amp; development</h2></div><p>Professional technologies and ongoing AI infrastructure study.</p></div>
+    <div class="skills-grid">
+      <article class="skill-set"><h3>Enterprise development</h3><p>Java, JSP, Servlets, EJB, REST APIs, SQL, WebSphere</p></article>
+      <article class="skill-set"><h3>Frontend &amp; data</h3><p>React, Next.js, TypeScript, FastAPI, BigQuery, relational databases</p></article>
+      <article class="skill-set"><h3>Operations &amp; delivery</h3><p>Application troubleshooting, log analysis, batch workflows, release validation, Docker, EKS</p></article>
+      <article class="skill-set learning"><h3>AI infrastructure learning</h3><p>Python, Kubernetes, Terraform, AWS, vLLM, Prometheus, Grafana, GPU monitoring</p></article>
+    </div>
+    <div class="education"><div><p class="eyebrow">EDUCATION</p><h3>Master’s in Data Science</h3></div><p>A foundation in data systems and applied analytics, complemented by ongoing hands-on software and infrastructure learning.</p></div>
+  </section>
+  <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+    <div><p class="eyebrow">CONNECT</p><h2 id="contact-title">Let’s talk engineering.</h2><p>Software engineering, platform engineering, application reliability and AI infrastructure.</p></div>
+    <a class="button primary" href="https://github.com/narender-akireddy">Visit my GitHub <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+<footer class="wrap footer"><span>Narendar Akireddy</span><span>Professional summaries only. No client code, data, or internal system details.</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
